@@ -1,7 +1,7 @@
 {
- "sm:robinhood": 1797936396,
- "sm:bsc": 1797936094,
- "sm:sol": 1797936381,
+ "sm:robinhood": 1797961399,
+ "sm:bsc": 1797960812,
+ "sm:sol": 1797961405,
  "w:robinhood:0x785f362a6d5ca85100e0601a8bc1f1466b7d92e9": 1792753159,
  "w:robinhood:0xf8ca7d499b1c2b003b9b503cd0b050ec5d98783c": 1793389881,
  "w:robinhood:0x867ab60b3d5655e5ba51e636ec160ffcffe5fa97": 1792767869,
@@ -16715,6 +16715,27 @@
    "B": 1301.207896909879,
    "C": 0.0,
    "D": 0.0
+  },
+  "robinhood:0x54abc4c7e662ee74baa83310f77f7d39e8a71e18": {
+   "sym": "ANTHOCRATS",
+   "A": 0.0,
+   "B": -636.68468344998,
+   "C": 0.0,
+   "D": 0.0
+  },
+  "robinhood:0x64805cb35f9d9eedbc4f5ab26b1474ac8fd11e18": {
+   "sym": "GROKODILE",
+   "A": 0.0,
+   "B": -552.6832631829008,
+   "C": 0.0,
+   "D": 0.0
+  },
+  "sol:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": {
+   "sym": "Grinch",
+   "A": 0.0,
+   "B": -756.4085433759,
+   "C": 0.0,
+   "D": 0.0
   }
  },
  "gflow_prev": {
@@ -31037,6 +31058,24 @@
   "robinhood:0x411efb0e7f985935daec3d4c3ebaea0d0ad7d89f": {
    "A": 0.0,
    "B": 1301.207896909879,
+   "C": 0.0,
+   "D": 0.0
+  },
+  "robinhood:0x54abc4c7e662ee74baa83310f77f7d39e8a71e18": {
+   "A": 0.0,
+   "B": -636.68468344998,
+   "C": 0.0,
+   "D": 0.0
+  },
+  "robinhood:0x64805cb35f9d9eedbc4f5ab26b1474ac8fd11e18": {
+   "A": 0.0,
+   "B": -552.6832631829008,
+   "C": 0.0,
+   "D": 0.0
+  },
+  "sol:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": {
+   "A": 0.0,
+   "B": -756.4085433759,
    "C": 0.0,
    "D": 0.0
   }
