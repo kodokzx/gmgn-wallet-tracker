@@ -4632,10 +4632,10 @@
   "last": "2026-10-15 01:38:43 +0000"
  },
  "robinhood:0xcec185eb182c47d1ba1efc84e6959e18cd620be4": {
-  "holders": 11541,
+  "holders": 11547,
   "sd": 402,
-  "mcap": 2507680.0,
-  "last": "2026-12-23 21:32:14 +0000"
+  "mcap": 2516480.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "bsc:0x5d01b8174a661600cf4f016bea9b073557847777": {
   "holders": 3792,
@@ -4836,10 +4836,10 @@
   "last": "2026-10-02 02:11:30 +0000"
  },
  "bsc:0x13920fe6467e9e3c852b8d365a036c995f0f7777": {
-  "holders": 5971,
+  "holders": 5967,
   "sd": 220,
-  "mcap": 944661.0,
-  "last": "2026-12-21 06:35:23 +0000"
+  "mcap": 1210950.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "sol:4WPn1oGVE7rza6PjFJwYpEXZn6qtjwxEKkCV9EtAxhUU": {
   "holders": 2940,
@@ -5826,10 +5826,10 @@
   "last": "2026-10-06 19:44:35 +0000"
  },
  "robinhood:0xec262a75e413fafd0df80480274532c79d42da09": {
-  "holders": 19967,
+  "holders": 19954,
   "sd": 320,
-  "mcap": 6519660.0,
-  "last": "2026-12-23 21:32:14 +0000"
+  "mcap": 6508900.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "sol:EFn88CiiFHhihqdr1Y11XBDxbbYarBf1ij92DsrigYwR": {
   "holders": 3462,
@@ -10626,10 +10626,10 @@
   "last": "2026-11-15 17:33:16 +0000"
  },
  "robinhood:0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec": {
-  "holders": 200699,
+  "holders": 200668,
   "sd": 1000,
-  "mcap": 19926800.0,
-  "last": "2026-12-23 16:37:28 +0000"
+  "mcap": 20295800.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "bsc:0x11156085985d298e67679419cc94f87268a67777": {
   "holders": 941,
@@ -11100,10 +11100,10 @@
   "last": "2026-11-21 08:50:55 +0000"
  },
  "sol:65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": {
-  "holders": 4133,
+  "holders": 4224,
   "sd": 176,
-  "mcap": 3987510.0,
-  "last": "2026-12-23 21:32:14 +0000"
+  "mcap": 3285610.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "sol:mXcP1bqxM8Tx6BQuFwTHqzE3m7JVMZspmxZ7pjQpump": {
   "holders": 3474,
@@ -12060,10 +12060,10 @@
   "last": "2026-11-29 23:21:53 +0000"
  },
  "bsc:0xfe1049935c793a8ba171ea5f2e2c5562bed07777": {
-  "holders": 5950,
+  "holders": 5953,
   "sd": 102,
-  "mcap": 439525.0,
-  "last": "2026-12-23 21:32:14 +0000"
+  "mcap": 438814.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "sol:DscMd4jdHrLbpgkVm4GoTF6hzoF6ENmFoeMZ6NkNWG9d": {
   "holders": 838,
@@ -12624,10 +12624,10 @@
   "last": "2026-12-07 04:34:35 +0000"
  },
  "sol:9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": {
-  "holders": 31185,
-  "sd": 749,
-  "mcap": 726007.0,
-  "last": "2026-12-06 23:35:23 +0000"
+  "holders": 30057,
+  "sd": 751,
+  "mcap": 305643.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "sol:HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": {
   "holders": 4818,
@@ -12678,10 +12678,10 @@
   "last": "2026-12-21 16:04:04 +0000"
  },
  "sol:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": {
-  "holders": 1942,
+  "holders": 1830,
   "sd": 170,
-  "mcap": 485231.0,
-  "last": "2026-12-23 02:48:54 +0000"
+  "mcap": 364413.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "sol:AdV7Hx6peVCheoD2Xm57kZzNNGsuERNkunGRdVCiPk2v": {
   "holders": 1453,
@@ -12714,10 +12714,10 @@
   "last": "2026-12-08 04:58:15 +0000"
  },
  "bsc:0x792a8226cfba102a5262fc4c5f31b1aa47fe7777": {
-  "holders": 5431,
+  "holders": 5458,
   "sd": 14,
-  "mcap": 594026.0,
-  "last": "2026-12-22 22:30:13 +0000"
+  "mcap": 612048.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "bsc:0x0e53d7c5fcf29f7bd96fe57f0f879b2712534444": {
   "holders": 952,
@@ -13158,10 +13158,10 @@
   "last": "2026-12-21 22:57:40 +0000"
  },
  "bsc:0xf9973eb58045da17066bc8fc4807602852547777": {
-  "holders": 1768,
+  "holders": 1772,
   "sd": 25,
-  "mcap": 286857.0,
-  "last": "2026-12-23 21:32:14 +0000"
+  "mcap": 279737.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "sol:Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump": {
   "holders": 1968,
@@ -13230,10 +13230,10 @@
   "last": "2026-12-18 08:24:23 +0000"
  },
  "sol:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": {
-  "holders": 3046,
+  "holders": 3039,
   "sd": 31,
-  "mcap": 245278.0,
-  "last": "2026-12-23 21:32:14 +0000"
+  "mcap": 254586.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "sol:GpXKFmoAkQpgLH8Srsin1syTQJUHsHyNkggcH5gYpump": {
   "holders": 965,
@@ -13512,16 +13512,16 @@
   "last": "2026-12-22 17:45:13 +0000"
  },
  "sol:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": {
-  "holders": 3146,
+  "holders": 3133,
   "sd": 13,
-  "mcap": 412062.0,
-  "last": "2026-12-23 16:37:28 +0000"
+  "mcap": 656784.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "sol:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": {
-  "holders": 10681,
-  "sd": 45,
-  "mcap": 2776980.0,
-  "last": "2026-12-23 21:32:14 +0000"
+  "holders": 10841,
+  "sd": 49,
+  "mcap": 2953720.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "sol:J1RHZ9KjGFfsPoBJsXDTpkJDn4Nq2PPWbXRutQbApump": {
   "holders": 950,
@@ -13560,10 +13560,10 @@
   "last": "2026-12-22 03:41:43 +0000"
  },
  "sol:9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump": {
-  "holders": 995,
+  "holders": 974,
   "sd": 12,
-  "mcap": 183259.0,
-  "last": "2026-12-23 21:32:14 +0000"
+  "mcap": 189495.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "sol:8b2hUCx9AtdBxxfWjMqmZU9CDPg5YkXuACm4QVRGhMBc": {
   "holders": 268,
@@ -13572,10 +13572,10 @@
   "last": "2026-12-21 22:57:40 +0000"
  },
  "sol:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": {
-  "holders": 4072,
+  "holders": 4076,
   "sd": 12,
-  "mcap": 477456.0,
-  "last": "2026-12-23 21:32:14 +0000"
+  "mcap": 529600.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "bsc:0x1f8e361d2e2b8699973d938a953023b882787777": {
   "holders": 531763,
@@ -13614,10 +13614,10 @@
   "last": "2026-12-23 02:48:54 +0000"
  },
  "bsc:0xacc24104c9e5cbe319c500eab381979c7ecf7777": {
-  "holders": 1797,
+  "holders": 1781,
   "sd": 6,
-  "mcap": 147790.0,
-  "last": "2026-12-23 21:32:14 +0000"
+  "mcap": 135648.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "sol:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": {
   "holders": 1202,
@@ -13638,10 +13638,10 @@
   "last": "2026-12-22 10:48:03 +0000"
  },
  "sol:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": {
-  "holders": 4486,
+  "holders": 4303,
   "sd": 11,
-  "mcap": 117305.0,
-  "last": "2026-12-23 21:32:14 +0000"
+  "mcap": 140967.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "sol:5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump": {
   "holders": 1196,
@@ -13698,10 +13698,10 @@
   "last": "2026-12-23 21:32:14 +0000"
  },
  "sol:H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": {
-  "holders": 723,
-  "sd": 5,
-  "mcap": 150444.0,
-  "last": "2026-12-23 21:32:14 +0000"
+  "holders": 796,
+  "sd": 6,
+  "mcap": 120145.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "sol:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": {
   "holders": 2772,
@@ -13710,15 +13710,21 @@
   "last": "2026-12-23 16:37:28 +0000"
  },
  "bsc:0x69c98386f337109d5e3afc734a8c07c4251f6666": {
-  "holders": 2673445,
+  "holders": 2689803,
   "sd": 14,
-  "mcap": 760250.0,
-  "last": "2026-12-23 21:32:14 +0000"
+  "mcap": 747701.0,
+  "last": "2026-12-24 01:49:16 +0000"
  },
  "sol:DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": {
   "holders": 950,
   "sd": 6,
   "mcap": 97390.2,
   "last": "2026-12-23 21:32:14 +0000"
+ },
+ "sol:2ZdKQhiUjA3oT1d1C8WmsENdfor7k4faPtf2T3SFpump": {
+  "holders": 1155,
+  "sd": 4,
+  "mcap": 124638.0,
+  "last": "2026-12-24 01:49:16 +0000"
  }
 }
